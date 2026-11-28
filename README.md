@@ -32,4 +32,4 @@ I’m a software development student at Silvertree Education with 2026 internshi
 
 **Silvertree Education** · Occupational Certificate in Software Development, NQF Level 5 · 2026
 
-**Richfield** · Bachelor of Science in Information Technology (NQF Level 7) · Distance learning · Provisionally accepted in August 2026
+**Richfield** · Bachelor of Science in Information Technology (NQF Level 7) · Currently studying
